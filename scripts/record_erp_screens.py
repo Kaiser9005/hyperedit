@@ -23,7 +23,7 @@ from playwright.async_api import async_playwright
 # Configuration
 # ---------------------------------------------------------------------------
 
-ERP_URL = "https://modules-rh-authentification-expert.vercel.app"
+ERP_URL = "https://kaltiv.app"
 # Credentials are read from the environment (load via .env — see .env.example).
 # Never hardcode credentials in source. Guarded by .claude/hooks/scan-secrets.sh.
 LOGIN_EMAIL = os.environ.get("ERP_LOGIN_EMAIL", "")
